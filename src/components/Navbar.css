@@ -1,0 +1,121 @@
+/* Navbar Styling */
+#navbar-custom1 {
+  background-color: #eeb5b5; /* Light black */
+  border-bottom: 1px solid #444;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Ensures logo and buttons are aligned */
+  flex-wrap: wrap;
+}
+.shadow-sm {
+  background-color: #e4405f;
+
+}
+.navbar-brand-custom {
+  font-weight: bold;
+  color: #000;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-nav {
+  text-align: center;
+}
+
+.nav-link-custom {
+  font-size: 16px;
+  margin: 5px 0;
+  color: #555;
+  text-align: center;
+}
+
+.nav-link-custom:hover {
+  color: #e4405f;
+}
+
+/* Stories Section */
+.stories-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: auto;
+  padding: 10px;
+  gap: 10px;
+}
+
+.story {
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.story-thumbnail {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+}
+
+.story-image {
+  width: 100%;
+  height: 100%;
+  border: 2px solid #e4405f;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.add-story {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 20px;
+  height: 20px;
+  background-color: #e4405f;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 20px;
+  font-size: 14px;
+}
+#navbar-custom1{
+  background-color: #eecab5;
+}
+.story-name {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+  }
+
+  .stories-container {
+    justify-content: flex-start;
+    white-space: nowrap;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .story-thumbnail {
+    width: 50px;
+    height: 50px;
+  }
+
+  .story-name {
+    font-size: 10px;
+  }
+}
